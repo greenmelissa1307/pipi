@@ -1,0 +1,3 @@
+1;WilliamAfton;Knife,1,99;Pizza,3,9
+2;Cassidy;Peaches,9,11;Liquor,6,9
+3;Charlotte Emily;Soap,1,8;Rope,1,3
